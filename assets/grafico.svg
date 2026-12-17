@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 500" role="img" aria-label="ARA 1142 hearing diary chart (stylized, not audiometry)">
+<rect width="880" height="500" fill="#160a04"/>
+<text x="40" y="44" font-family="monospace" font-size="23" font-weight="700" fill="#fff7ed">ARA 1142 — Hearing diary (stylized audiogram grid)</text>
+<text x="40" y="68" font-family="monospace" font-size="13" fill="#fdba74">Personal diary visualization only — not audiometry, not a diagnosis.</text>
+<line x1="90.0" y1="90" x2="90.0" y2="400" stroke="#7c2d12" stroke-width="1"/>
+<text x="76.0" y="82" font-family="monospace" font-size="13" fill="#fdba74">250 Hz</text>
+<line x1="238.0" y1="90" x2="238.0" y2="400" stroke="#7c2d12" stroke-width="1"/>
+<text x="224.0" y="82" font-family="monospace" font-size="13" fill="#fdba74">500 Hz</text>
+<line x1="386.0" y1="90" x2="386.0" y2="400" stroke="#7c2d12" stroke-width="1"/>
+<text x="372.0" y="82" font-family="monospace" font-size="13" fill="#fdba74">1k Hz</text>
+<line x1="534.0" y1="90" x2="534.0" y2="400" stroke="#7c2d12" stroke-width="1"/>
+<text x="520.0" y="82" font-family="monospace" font-size="13" fill="#fdba74">2k Hz</text>
+<line x1="682.0" y1="90" x2="682.0" y2="400" stroke="#7c2d12" stroke-width="1"/>
+<text x="668.0" y="82" font-family="monospace" font-size="13" fill="#fdba74">4k Hz</text>
+<line x1="830.0" y1="90" x2="830.0" y2="400" stroke="#7c2d12" stroke-width="1"/>
+<text x="816.0" y="82" font-family="monospace" font-size="13" fill="#fdba74">8k Hz</text>
+<line x1="90" y1="90.0" x2="830" y2="90.0" stroke="#431407" stroke-width="1"/>
+<text x="48" y="94.0" font-family="monospace" font-size="12" fill="#fdba74">-10</text>
+<line x1="90" y1="121.0" x2="830" y2="121.0" stroke="#431407" stroke-width="1"/>
+<text x="48" y="125.0" font-family="monospace" font-size="12" fill="#fdba74">0</text>
+<line x1="90" y1="152.0" x2="830" y2="152.0" stroke="#431407" stroke-width="1"/>
+<text x="48" y="156.0" font-family="monospace" font-size="12" fill="#fdba74">10</text>
+<line x1="90" y1="183.0" x2="830" y2="183.0" stroke="#431407" stroke-width="1"/>
+<text x="48" y="187.0" font-family="monospace" font-size="12" fill="#fdba74">20</text>
+<line x1="90" y1="214.0" x2="830" y2="214.0" stroke="#431407" stroke-width="1"/>
+<text x="48" y="218.0" font-family="monospace" font-size="12" fill="#fdba74">30</text>
+<line x1="90" y1="245.0" x2="830" y2="245.0" stroke="#431407" stroke-width="1"/>
+<text x="48" y="249.0" font-family="monospace" font-size="12" fill="#fdba74">40</text>
+<line x1="90" y1="276.0" x2="830" y2="276.0" stroke="#431407" stroke-width="1"/>
+<text x="48" y="280.0" font-family="monospace" font-size="12" fill="#fdba74">50</text>
+<line x1="90" y1="307.0" x2="830" y2="307.0" stroke="#431407" stroke-width="1"/>
+<text x="48" y="311.0" font-family="monospace" font-size="12" fill="#fdba74">60</text>
+<line x1="90" y1="338.0" x2="830" y2="338.0" stroke="#431407" stroke-width="1"/>
+<text x="48" y="342.0" font-family="monospace" font-size="12" fill="#fdba74">70</text>
+<line x1="90" y1="369.0" x2="830" y2="369.0" stroke="#431407" stroke-width="1"/>
+<text x="48" y="373.0" font-family="monospace" font-size="12" fill="#fdba74">80</text>
+<line x1="90" y1="400.0" x2="830" y2="400.0" stroke="#431407" stroke-width="1"/>
+<text x="48" y="404.0" font-family="monospace" font-size="12" fill="#fdba74">90</text>
+<text x="12" y="82" font-family="monospace" font-size="12" fill="#fdba74">dB</text>
+<polyline points="90.0,204.7 172.2,232.6 254.4,260.5 336.7,232.6 418.9,288.4 501.1,260.5 583.3,316.3 665.6,288.4 747.8,260.5 830.0,260.5" fill="none" stroke="#f59e0b" stroke-width="3" stroke-linejoin="round" opacity="0.75"/>
+<circle cx="90.0" cy="204.7" r="9" fill="none" stroke="#fbbf24" stroke-width="3.5"/>
+<text x="64.0" y="424" font-family="monospace" font-size="11" fill="#ffedd5">11-18</text>
+<circle cx="172.2" cy="232.6" r="9" fill="none" stroke="#fbbf24" stroke-width="3.5"/>
+<text x="146.2" y="424" font-family="monospace" font-size="11" fill="#ffedd5">11-21</text>
+<path d="M246.4 252.5 L262.4 268.5 M262.4 252.5 L246.4 268.5" stroke="#fb923c" stroke-width="3.5" stroke-linecap="round"/>
+<circle cx="254.4" cy="260.5" r="9" fill="none" stroke="#fbbf24" stroke-width="3.5"/>
+<text x="228.4" y="424" font-family="monospace" font-size="11" fill="#ffedd5">11-25</text>
+<path d="M328.7 224.6 L344.7 240.6 M344.7 224.6 L328.7 240.6" stroke="#fb923c" stroke-width="3.5" stroke-linecap="round"/>
+<text x="310.7" y="424" font-family="monospace" font-size="11" fill="#ffedd5">11-29</text>
+<circle cx="418.9" cy="288.4" r="9" fill="none" stroke="#fbbf24" stroke-width="3.5"/>
+<text x="392.9" y="424" font-family="monospace" font-size="11" fill="#ffedd5">12-02</text>
+<path d="M493.1 252.5 L509.1 268.5 M509.1 252.5 L493.1 268.5" stroke="#fb923c" stroke-width="3.5" stroke-linecap="round"/>
+<circle cx="501.1" cy="260.5" r="9" fill="none" stroke="#fbbf24" stroke-width="3.5"/>
+<text x="475.1" y="424" font-family="monospace" font-size="11" fill="#ffedd5">12-05</text>
+<circle cx="583.3" cy="316.3" r="9" fill="none" stroke="#fbbf24" stroke-width="3.5"/>
+<text x="557.3" y="424" font-family="monospace" font-size="11" fill="#ffedd5">12-08</text>
+<circle cx="665.6" cy="288.4" r="9" fill="none" stroke="#fbbf24" stroke-width="3.5"/>
+<text x="639.6" y="424" font-family="monospace" font-size="11" fill="#ffedd5">12-11</text>
+<path d="M739.8 252.5 L755.8 268.5 M755.8 252.5 L739.8 268.5" stroke="#fb923c" stroke-width="3.5" stroke-linecap="round"/>
+<circle cx="747.8" cy="260.5" r="9" fill="none" stroke="#fbbf24" stroke-width="3.5"/>
+<text x="721.8" y="424" font-family="monospace" font-size="11" fill="#ffedd5">12-14</text>
+<circle cx="830.0" cy="260.5" r="9" fill="none" stroke="#fbbf24" stroke-width="3.5"/>
+<text x="804.0" y="424" font-family="monospace" font-size="11" fill="#ffedd5">12-17</text>
+<text x="40" y="468" font-family="monospace" font-size="14" fill="#ffedd5">X = left · O = right · 10 entries · avg tinnitus 5.0 · avg clarity 6.3 · loud 695 min</text>
+</svg>
